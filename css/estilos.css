@@ -1,0 +1,255 @@
+:root {
+  --gs-fondo: #e8eef6;
+  --gs-tinta: #12183a;
+  --gs-blanco: #ffffff;
+  --gs-turquesa: #00a896;
+  --gs-ambar: #ffb703;
+  --gs-borde: 3px solid var(--gs-tinta);
+  --gs-sombra: 6px 6px 0 var(--gs-tinta);
+}
+
+body {
+  background: var(--gs-fondo);
+  color: var(--gs-tinta);
+  font-family: "Figtree", system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 3px solid var(--gs-turquesa);
+  outline-offset: 3px;
+}
+
+/* ---------- Navbar ---------- */
+.gs-nav {
+  background: var(--gs-blanco);
+  border-bottom: var(--gs-borde);
+}
+.gs-brand {
+  font-size: 1.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.gs-brand-mark {
+  width: 1.5rem;
+  height: 1.5rem;
+  background: var(--gs-turquesa);
+  border: var(--gs-borde);
+  border-radius: 0.4rem;
+  box-shadow: 3px 3px 0 var(--gs-ambar);
+}
+.gs-nav .nav-link {
+  color: var(--gs-tinta);
+  font-weight: 600;
+}
+.gs-nav .nav-link:hover,
+.gs-nav .nav-link.show {
+  color: var(--gs-turquesa);
+}
+.gs-toggler {
+  border: var(--gs-borde);
+}
+.gs-menu {
+  border: var(--gs-borde);
+  border-radius: 0.75rem;
+  box-shadow: 4px 4px 0 var(--gs-tinta);
+  padding: 0.4rem;
+}
+.gs-menu .dropdown-item {
+  border-radius: 0.4rem;
+  font-weight: 500;
+}
+.gs-menu .dropdown-item:hover {
+  background: var(--gs-ambar);
+  color: var(--gs-tinta);
+}
+.gs-cart {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  padding: 0.35rem 0.8rem;
+  border: var(--gs-borde);
+  border-radius: 999px;
+  background: var(--gs-ambar);
+}
+.gs-cart-count {
+  background: var(--gs-tinta);
+  color: var(--gs-blanco);
+  border-radius: 999px;
+  min-width: 1.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+/* ---------- Carousel ---------- */
+.gs-carousel {
+  border: var(--gs-borde);
+  border-radius: 1rem;
+  box-shadow: var(--gs-sombra);
+  overflow: hidden;
+  background: var(--gs-tinta);
+}
+.gs-slide,
+.gs-thumb {
+  position: relative;
+  overflow: hidden;
+  background: var(--img) center / cover no-repeat;
+}
+.gs-slide::before,
+.gs-thumb::before {
+  content: "";
+  position: absolute;
+  inset: -20px;
+  background: var(--img) center / cover no-repeat;
+  filter: blur(18px) brightness(0.85);
+}
+.gs-slide img,
+.gs-thumb img {
+  position: relative;
+  display: block;
+  margin: 0 auto;
+  object-fit: contain;
+}
+.gs-slide { height: 420px; }
+.gs-slide img { height: 100%; width: auto; max-width: 100%; }
+.gs-caption {
+  position: absolute;
+  left: 1.5rem;
+  bottom: 3.2rem;
+  max-width: 26rem;
+  background: var(--gs-ambar);
+  border: var(--gs-borde);
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+  box-shadow: 4px 4px 0 var(--gs-tinta);
+}
+.gs-caption h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.25rem;
+}
+.gs-caption p {
+  margin-bottom: 0;
+}
+.gs-carousel .carousel-indicators [data-bs-target] {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--gs-tinta);
+  background-color: var(--gs-blanco);
+  opacity: 1;
+}
+.gs-carousel .carousel-indicators .active {
+  background-color: var(--gs-turquesa);
+}
+
+/* ---------- Tarjetas ---------- */
+.gs-title {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+.gs-card {
+  background: var(--gs-blanco);
+  border: var(--gs-borde);
+  border-radius: 1rem;
+  box-shadow: var(--gs-sombra);
+  overflow: hidden;
+}
+.gs-thumb {
+  height: 200px;
+  border-bottom: var(--gs-borde);
+}
+.gs-thumb img { height: 100%; width: auto; max-width: 100%; }
+.gs-card .card-title {
+  font-size: 1.3rem;
+}
+.gs-badge-plat,
+.gs-badge-gen {
+  border: 2px solid var(--gs-tinta);
+  color: var(--gs-tinta);
+  font-weight: 600;
+}
+.gs-badge-plat { background: var(--gs-turquesa); }
+.gs-badge-gen  { background: var(--gs-ambar); }
+
+.gs-price {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-weight: 800;
+  font-size: 1.5rem;
+}
+.gs-btn {
+  background: var(--gs-tinta);
+  color: var(--gs-blanco);
+  border: var(--gs-borde);
+  border-radius: 0.6rem;
+  font-weight: 600;
+  padding: 0.4rem 1.1rem;
+}
+.gs-btn:hover {
+  background: var(--gs-turquesa);
+  color: var(--gs-tinta);
+}
+.gs-btn.agregado,
+.gs-btn.agregado:hover {
+  background: #2e9e4f;
+  border-color: var(--gs-tinta);
+  color: var(--gs-blanco);
+}
+
+/* ---------- Footer ---------- */
+.gs-footer {
+  background: var(--gs-tinta);
+  color: #dfe6f5;
+  border-top: 6px solid var(--gs-ambar);
+}
+.gs-footer h4 {
+  color: var(--gs-blanco);
+  font-size: 1.15rem;
+  margin-bottom: 0.9rem;
+}
+.gs-footer address {
+  font-style: normal;
+}
+.gs-footer a {
+  color: #dfe6f5;
+  text-decoration: none;
+}
+.gs-footer a:hover {
+  color: var(--gs-ambar);
+  text-decoration: underline;
+}
+.gs-hr {
+  border-color: #dfe6f5;
+  opacity: 0.25;
+}
+
+/* ---------- Aviso ---------- */
+.gs-toast {
+  border: var(--gs-borde);
+  border-radius: 0.75rem;
+  box-shadow: 4px 4px 0 var(--gs-tinta);
+}
+
+/* ---------- Móvil ---------- */
+@media (max-width: 767.98px) {
+  .gs-slide { height: 300px; }
+  .gs-caption {
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: 2.6rem;
+    max-width: none;
+    padding: 0.7rem 0.9rem;
+  }
+  .gs-caption h2 { font-size: 1.2rem; }
+  .gs-caption p { font-size: 0.9rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}

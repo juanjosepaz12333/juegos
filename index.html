@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GameStore | Videojuegos para todas las plataformas</title>
+
+  <!-- Bootstrap 5 (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Estilos propios -->
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg gs-nav sticky-top">
+    <div class="container">
+      <a class="navbar-brand gs-brand" href="#inicio">
+        <span class="gs-brand-mark" aria-hidden="true"></span>GameStore
+      </a>
+      <button class="navbar-toggler gs-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+              aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-lg-auto gap-lg-2">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Géneros</a>
+            <ul class="dropdown-menu gs-menu">
+              <li><a class="dropdown-item" href="#catalogo">Acción</a></li>
+              <li><a class="dropdown-item" href="#catalogo">Aventura</a></li>
+              <li><a class="dropdown-item" href="#catalogo">Estrategia</a></li>
+              <li><a class="dropdown-item" href="#catalogo">Deportes</a></li>
+              <li><a class="dropdown-item" href="#catalogo">Rol (RPG)</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Plataformas</a>
+            <ul class="dropdown-menu gs-menu">
+              <li><a class="dropdown-item" href="#catalogo">PC</a></li>
+              <li><a class="dropdown-item" href="#catalogo">PlayStation 5</a></li>
+              <li><a class="dropdown-item" href="#catalogo">Xbox Series</a></li>
+              <li><a class="dropdown-item" href="#catalogo">Nintendo Switch</a></li>
+              <li><a class="dropdown-item" href="#catalogo">Móvil</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Nosotros</a>
+            <ul class="dropdown-menu dropdown-menu-lg-end gs-menu">
+              <li><a class="dropdown-item" href="#contacto">Quiénes somos</a></li>
+              <li><a class="dropdown-item" href="#contacto">Sucursales</a></li>
+              <li><a class="dropdown-item" href="#contacto">Garantía de juegos</a></li>
+              <li><a class="dropdown-item" href="#contacto">Preguntas frecuentes</a></li>
+              <li><a class="dropdown-item" href="#contacto">Contacto</a></li>
+            </ul>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <span class="gs-cart" title="Productos en el carrito">
+              Carrito <span id="contadorCarrito" class="gs-cart-count">0</span>
+            </span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="inicio">
+
+    <!-- ============ CAROUSEL ============ -->
+    <section class="container pt-4 pt-lg-5">
+      <div id="destacados" class="carousel slide gs-carousel" data-bs-ride="carousel" data-bs-interval="4000">
+
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#destacados" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Juego 1"></button>
+          <button type="button" data-bs-target="#destacados" data-bs-slide-to="1" aria-label="Juego 2"></button>
+          <button type="button" data-bs-target="#destacados" data-bs-slide-to="2" aria-label="Juego 3"></button>
+          <button type="button" data-bs-target="#destacados" data-bs-slide-to="3" aria-label="Juego 4"></button>
+          <button type="button" data-bs-target="#destacados" data-bs-slide-to="4" aria-label="Juego 5"></button>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="gs-slide" style="--img:url('img/gta-v.jpeg')">
+              <img src="img/gta-v.jpeg" alt="Portada de Grand Theft Auto V">
+            </div>
+            <div class="gs-caption">
+              <h2>Grand Theft Auto V</h2>
+              <p>Tres protagonistas, una ciudad enorme y un mundo abierto que sigue vigente.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="gs-slide" style="--img:url('img/fc26.jpeg')">
+              <img src="img/fc26.jpeg" alt="Portada de EA Sports FC 26">
+            </div>
+            <div class="gs-caption">
+              <h2>EA Sports FC 26</h2>
+              <p>El fútbol de siempre con jugadores y equipos actualizados para la nueva temporada.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="gs-slide" style="--img:url('img/elden-ring.jpeg')">
+              <img src="img/elden-ring.jpeg" alt="Portada de Elden Ring">
+            </div>
+            <div class="gs-caption">
+              <h2>Elden Ring</h2>
+              <p>Explora las Tierras Intermedias y enfrenta jefes colosales en un RPG de acción.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="gs-slide" style="--img:url('img/silksong.jpeg')">
+              <img src="img/silksong.jpeg" alt="Portada de Hollow Knight: Silksong">
+            </div>
+            <div class="gs-caption">
+              <h2>Hollow Knight: Silksong</h2>
+              <p>Hornet protagoniza una nueva aventura de plataformas y exploración.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="gs-slide" style="--img:url('img/black-ops-6.jpeg')">
+              <img src="img/black-ops-6.jpeg" alt="Portada de Call of Duty: Black Ops 6">
+            </div>
+            <div class="gs-caption">
+              <h2>Call of Duty: Black Ops 6</h2>
+              <p>Campaña de espionaje y multijugador rápido ambientados en los años 90.</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#destacados" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#destacados" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ CATÁLOGO ============ -->
+    <section class="container py-5" id="catalogo">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-2">
+        <h2 class="gs-title mb-0">Lo que se está jugando esta semana</h2>
+        <p class="mb-0 text-secondary">Precios en bolivianos (Bs), con entrega en Santa Cruz.</p>
+      </div>
+
+      <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-3">
+
+        <div class="col">
+          <article class="card gs-card h-100">
+            <div class="gs-thumb" style="--img:url('img/zelda-totk.jpeg')">
+              <img src="img/zelda-totk.jpeg" alt="Portada de The Legend of Zelda: Tears of the Kingdom">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="mb-2">
+                <span class="badge gs-badge-plat">Nintendo Switch</span>
+                <span class="badge gs-badge-gen">Aventura</span>
+              </div>
+              <h3 class="card-title">The Legend of Zelda: Tears of the Kingdom</h3>
+              <p class="card-text">Construye vehículos, explora el cielo y las profundidades de Hyrule.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="gs-price">Bs 329</span>
+                <button class="btn gs-btn btn-comprar" data-nombre="The Legend of Zelda: Tears of the Kingdom" data-precio="329">Comprar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card gs-card h-100">
+            <div class="gs-thumb" style="--img:url('img/mortal-kombat-1.jpeg')">
+              <img src="img/mortal-kombat-1.jpeg" alt="Portada de Mortal Kombat 1">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="mb-2">
+                <span class="badge gs-badge-plat">PlayStation 5</span>
+                <span class="badge gs-badge-gen">Acción</span>
+              </div>
+              <h3 class="card-title">Mortal Kombat 1</h3>
+              <p class="card-text">Un nuevo universo de luchadores con combates brutales y modo historia.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="gs-price">Bs 349</span>
+                <button class="btn gs-btn btn-comprar" data-nombre="Mortal Kombat 1" data-precio="349">Comprar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card gs-card h-100">
+            <div class="gs-thumb" style="--img:url('img/elden-ring.jpeg')">
+              <img src="img/elden-ring.jpeg" alt="Portada de Elden Ring">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="mb-2">
+                <span class="badge gs-badge-plat">PC</span>
+                <span class="badge gs-badge-gen">Rol (RPG)</span>
+              </div>
+              <h3 class="card-title">Elden Ring</h3>
+              <p class="card-text">Mundo abierto de fantasía oscura creado por FromSoftware y George R. R. Martin.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="gs-price">Bs 299</span>
+                <button class="btn gs-btn btn-comprar" data-nombre="Elden Ring" data-precio="299">Comprar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card gs-card h-100">
+            <div class="gs-thumb" style="--img:url('img/silksong.jpeg')">
+              <img src="img/silksong.jpeg" alt="Portada de Hollow Knight: Silksong">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="mb-2">
+                <span class="badge gs-badge-plat">Nintendo Switch</span>
+                <span class="badge gs-badge-gen">Aventura</span>
+              </div>
+              <h3 class="card-title">Hollow Knight: Silksong</h3>
+              <p class="card-text">Plataformas 2D con insectos, jefes difíciles y un reino por descubrir.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="gs-price">Bs 119</span>
+                <button class="btn gs-btn btn-comprar" data-nombre="Hollow Knight: Silksong" data-precio="119">Comprar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card gs-card h-100">
+            <div class="gs-thumb" style="--img:url('img/fc26.jpeg')">
+              <img src="img/fc26.jpeg" alt="Portada de EA Sports FC 26">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="mb-2">
+                <span class="badge gs-badge-plat">PlayStation 5</span>
+                <span class="badge gs-badge-gen">Deportes</span>
+              </div>
+              <h3 class="card-title">EA Sports FC 26</h3>
+              <p class="card-text">Partidos, Ultimate Team y modos de carrera con las ligas más importantes.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="gs-price">Bs 399</span>
+                <button class="btn gs-btn btn-comprar" data-nombre="EA Sports FC 26" data-precio="399">Comprar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col">
+          <article class="card gs-card h-100">
+            <div class="gs-thumb" style="--img:url('img/black-ops-6.jpeg')">
+              <img src="img/black-ops-6.jpeg" alt="Portada de Call of Duty: Black Ops 6">
+            </div>
+            <div class="card-body d-flex flex-column">
+              <div class="mb-2">
+                <span class="badge gs-badge-plat">Xbox Series</span>
+                <span class="badge gs-badge-gen">Acción</span>
+              </div>
+              <h3 class="card-title">Call of Duty: Black Ops 6</h3>
+              <p class="card-text">Disparos en primera persona con campaña, multijugador y zombis.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center">
+                <span class="gs-price">Bs 415</span>
+                <button class="btn gs-btn btn-comprar" data-nombre="Call of Duty: Black Ops 6" data-precio="415">Comprar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="gs-footer" id="contacto">
+    <div class="container py-5">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h4>GameStore</h4>
+          <address class="mb-0">
+            Av. Cristo Redentor #1250<br>
+            Santa Cruz de la Sierra, Bolivia<br>
+            Tel: +591 3 345 6789<br>
+            hola@gamestore.bo
+          </address>
+        </div>
+        <div class="col-6 col-md-4">
+          <h4>Enlaces rápidos</h4>
+          <ul class="list-unstyled mb-0">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#catalogo">Catálogo</a></li>
+            <li><a href="#contacto">Garantía</a></li>
+            <li><a href="#contacto">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h4>Síguenos</h4>
+          <ul class="list-unstyled mb-0">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">YouTube</a></li>
+            <li><a href="#">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="gs-hr my-4">
+      <p class="small mb-0">&copy; 2026 GameStore. Proyecto académico de Diseño Web I.</p>
+    </div>
+  </footer>
+
+  <!-- Aviso de compra -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="avisoCompra" class="toast gs-toast" role="status" aria-live="polite" aria-atomic="true" data-bs-delay="3500">
+      <div class="toast-header">
+        <strong class="me-auto">Producto agregado</strong>
+        <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+      <div class="toast-body" id="avisoTexto"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
